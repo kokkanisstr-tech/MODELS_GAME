@@ -491,8 +491,10 @@ def build_steppe_bow_and_arrow(mats):
     bm.faces.new(tuple(prev))
     create_obj("Bow_Limbs", bm, mats["wood"], bow_col)
 
-    # Leather grip wrap at center
-    lathe("Bow_GripWrap", [(0.0, -0.095), (0.022, -0.09), (0.024, 0.0), (0.022, 0.09), (0.0, 0.095)], 14, mats["leather"], bow_col)
+    # Leather grip wrap + fur-trimmed guard cuffs at center (matching 02_weapons_arsenal.jpg)
+    lathe("Bow_GripWrap", [(0.0, -0.105), (0.024, -0.098), (0.027, 0.0), (0.024, 0.098), (0.0, 0.105)], 14, mats["leather"], bow_col)
+    lathe("Bow_GripFurTop", [(0.020, 0.088), (0.032, 0.105), (0.030, 0.128), (0.018, 0.135)], 14, mats["fur"], bow_col)
+    lathe("Bow_GripFurBot", [(0.018, -0.135), (0.030, -0.128), (0.032, -0.105), (0.020, -0.088)], 14, mats["fur"], bow_col)
 
     # Bowstring between tip_bot and tip_top
     bm_s = bmesh.new()
@@ -567,6 +569,30 @@ def build_steppe_bow_and_arrow(mats):
     q_fur.scale = (1.15, 0.78, 1.0)
     bpy.context.view_layer.objects.active = q_fur
     bpy.ops.object.transform_apply(scale=True)
+
+    # 5 feathered arrows packed inside the quiver (matching 02_weapons_arsenal.jpg)
+    arrow_offsets = [(-0.030, 0.008, -0.10), (-0.014, -0.006, -0.04), (0.002, 0.010, 0.01), (0.018, -0.008, 0.06), (0.032, 0.005, 0.11)]
+    for idx, (ax, ay, tilt) in enumerate(arrow_offsets):
+        sh = lathe(f"Quiver_ArrowShaft_{idx}", [(0.0, 0.15), (0.0042, 0.16), (0.0042, 0.72), (0.0, 0.725)], 8, mats["wood"], quiv_col)
+        sh.location = (ax, ay, 0.0)
+        sh.rotation_euler = (0.0, tilt, 0.0)
+        # Fletching feathers at top of each arrow
+        bm_qf = bmesh.new()
+        for f_i in range(3):
+            fa = 2.0 * math.pi * f_i / 3.0
+            ca, sa = math.cos(fa), math.sin(fa)
+            v0 = bm_qf.verts.new((0.004 * ca, 0.004 * sa, 0.58))
+            v1 = bm_qf.verts.new((0.022 * ca, 0.022 * sa, 0.60))
+            v2 = bm_qf.verts.new((0.020 * ca, 0.020 * sa, 0.70))
+            v3 = bm_qf.verts.new((0.004 * ca, 0.004 * sa, 0.715))
+            bm_qf.faces.new((v0, v1, v2, v3))
+        qf = create_obj(f"Quiver_ArrowFletch_{idx}", bm_qf, mats["fur"], quiv_col)
+        qf.location = (ax, ay, 0.0)
+        qf.rotation_euler = (0.0, tilt, 0.0)
+        sol_q = qf.modifiers.new("Solidify", 'SOLIDIFY')
+        sol_q.thickness = 0.0014
+        bpy.context.view_layer.objects.active = qf
+        bpy.ops.object.modifier_apply(modifier="Solidify")
 
     export_collection(quiv_col, "SM_SteppeQuiver")
     return bow_col, arr_col, quiv_col

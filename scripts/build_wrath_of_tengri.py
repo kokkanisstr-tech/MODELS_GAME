@@ -58,9 +58,9 @@ def make_material_dark_iron():
 
     out = nt.nodes.new("ShaderNodeOutputMaterial")
     bsdf = nt.nodes.new("ShaderNodeBsdfPrincipled")
-    bsdf.inputs["Base Color"].default_value = (0.045, 0.052, 0.062, 1.0)
-    bsdf.inputs["Metallic"].default_value = 0.88
-    bsdf.inputs["Roughness"].default_value = 0.38
+    bsdf.inputs["Base Color"].default_value = (0.025, 0.030, 0.038, 1.0)
+    bsdf.inputs["Metallic"].default_value = 0.90
+    bsdf.inputs["Roughness"].default_value = 0.34
 
     tex_coord = nt.nodes.new("ShaderNodeTexCoord")
     noise = nt.nodes.new("ShaderNodeTexNoise")
@@ -95,9 +95,9 @@ def make_material_antique_gold():
 
     out = nt.nodes.new("ShaderNodeOutputMaterial")
     bsdf = nt.nodes.new("ShaderNodeBsdfPrincipled")
-    bsdf.inputs["Base Color"].default_value = (0.64, 0.46, 0.18, 1.0)
-    bsdf.inputs["Metallic"].default_value = 0.92
-    bsdf.inputs["Roughness"].default_value = 0.30
+    bsdf.inputs["Base Color"].default_value = (0.54, 0.37, 0.13, 1.0)
+    bsdf.inputs["Metallic"].default_value = 0.94
+    bsdf.inputs["Roughness"].default_value = 0.27
 
     tex_coord = nt.nodes.new("ShaderNodeTexCoord")
     noise = nt.nodes.new("ShaderNodeTexNoise")
@@ -202,9 +202,9 @@ def make_material_leather():
 
     out = nt.nodes.new("ShaderNodeOutputMaterial")
     bsdf = nt.nodes.new("ShaderNodeBsdfPrincipled")
-    bsdf.inputs["Base Color"].default_value = (0.075, 0.048, 0.036, 1.0)
+    bsdf.inputs["Base Color"].default_value = (0.022, 0.014, 0.010, 1.0)
     bsdf.inputs["Metallic"].default_value = 0.0
-    bsdf.inputs["Roughness"].default_value = 0.68
+    bsdf.inputs["Roughness"].default_value = 0.62
 
     tex_coord = nt.nodes.new("ShaderNodeTexCoord")
     vor = nt.nodes.new("ShaderNodeTexVoronoi")
@@ -228,9 +228,9 @@ def make_material_crimson_banner():
 
     out = nt.nodes.new("ShaderNodeOutputMaterial")
     bsdf = nt.nodes.new("ShaderNodeBsdfPrincipled")
-    bsdf.inputs["Base Color"].default_value = (0.24, 0.035, 0.035, 1.0)
+    bsdf.inputs["Base Color"].default_value = (0.14, 0.018, 0.018, 1.0)
     bsdf.inputs["Metallic"].default_value = 0.0
-    bsdf.inputs["Roughness"].default_value = 0.85
+    bsdf.inputs["Roughness"].default_value = 0.84
 
     tex_coord = nt.nodes.new("ShaderNodeTexCoord")
     wave = nt.nodes.new("ShaderNodeTexWave")
