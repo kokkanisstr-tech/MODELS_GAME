@@ -138,7 +138,7 @@ def generate_hd_pbr_maps():
     print("Generated 4 HD 2K PBR maps for Main Hero!")
 
 
-def import_hd_hero(target_height=1.82, target_faces=130000):
+def import_hd_hero(target_height=1.82, target_faces=50000):
     bpy.ops.import_scene.gltf(filepath=HERO_RAW)
     meshes = [o for o in bpy.context.scene.objects if o.type == 'MESH']
     bpy.ops.object.select_all(action='DESELECT')
@@ -410,7 +410,7 @@ def render_three_views():
 def main():
     clear_scene()
     generate_hd_pbr_maps()
-    hero = import_hd_hero(target_height=1.82, target_faces=130000)
+    hero = import_hd_hero(target_height=1.82, target_faces=50000)
     assign_hero_front_back_uvs(hero)
     hero.data.materials.clear()
     hero.data.materials.append(build_hero_hd_material())
