@@ -1,0 +1,17 @@
+---,Region,MarkerType,Name_KZ,Name_RU,Name_EN,MapUV_X,MapUV_Y,FastTravel,RevealsFog,SpiritLinked,UnlockedByDefault
+M_Zhetysu_WhiteOshaq,Zhetysu,Oshaq,Ақ-Ошақ ауылы,Ауыл Ақ-Ошақ,White Oshaq Aul,0.38,0.82,true,true,None,true
+M_Zhetysu_Bayterek,Zhetysu,Sanctuary,Бәйтерек панасы,Священное Дерево Бәйтерек,Bayterek Sacred Tree,0.20,0.63,true,false,Dala,false
+M_Zhetysu_Tamgaly,Zhetysu,SpiritShrine,Таңбалы шатқалы,Каньон Петроглифов Таңбалы,Tamgaly Petroglyph Canyon,0.39,0.66,true,false,Dala,false
+M_Zhetysu_Qaragayly,Zhetysu,Qystau,Қарағайлы бұлақ,Речной ауыл Қарағайлы бұлақ,Qaragayly Bulaq,0.28,0.75,true,false,None,false
+M_AkDala_KeruenSarai,AkDala,Dungeon,Өртенген Керуен-Сарай,Сгоревший Керуен-Сарай,Burned Keruen-Sarai,0.58,0.69,false,false,Zhoryq,false
+M_AkDala_Munara,AkDala,Watchtower,Мұнара күзеті,Сторожевые башни Мұнара,Munara Watchtowers,0.79,0.65,true,true,None,false
+M_AkDala_AidaharMazar,AkDala,SpiritShrine,Айдаһар мазары,Подземный Мазар Айдаһара,Aidahar Mazar,0.83,0.83,true,false,Zhoryq,false
+M_AkDala_SaryBel,AkDala,Qystau,Сары-Бел қыстауы,Стойбище Сары-Бел,Sary-Bel Qystau,0.69,0.79,true,false,None,false
+M_MuzTau_BoriQystau,MuzTau,Qystau,Бөрі-Қыстау,Зимовье Бөрі-Қыстау,Bori-Qystau,0.28,0.44,true,false,None,false
+M_MuzTau_FrostDau,MuzTau,Dungeon,Мұз-Дәу үңгірі,Пещера Мұз-Дәу,Frost Dau Cavern,0.17,0.39,false,false,None,false
+M_MuzTau_FrozenTemple,MuzTau,SpiritShrine,Мұздаған Көк Ғибадатханасы,Замёрзший Храм Неба,Frozen Sky Temple,0.40,0.34,true,false,Tengri,false
+M_MuzTau_QarBarysy,MuzTau,BossArena,Қар барысы шыңы,Вершина Қар барысы,Qar Barysy Summit,0.26,0.17,true,true,Tengri,false
+M_KulDala_SovietTower,KulDala,Watchtower,Кеңес мұнарасы (Жаңғырық),Вышка Эха (Семей),Soviet Echoes Watchtower,0.56,0.40,true,true,None,false
+M_KulDala_Rift,KulDala,Dungeon,Дала жады жарығы,Разлом Дала жады,Dala Zhady Rift,0.67,0.50,true,false,Bilik,false
+M_KulDala_KulOshaq,KulDala,Qystau,Күл-Ошақ лагері,Лагерь беженцев Күл-Ошақ,Kul-Oshaq Camp,0.61,0.47,true,false,None,false
+M_KulDala_Citadel,KulDala,BossArena,Қара Орда (DARK-KHAN),Чёрная Ставка DARK-KHAN,Dark-Khan Citadel,0.74,0.26,true,false,Bilik,false
