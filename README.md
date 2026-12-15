@@ -1,4 +1,4 @@
-﻿# MODELS_GAME
+# MODELS_GAME
 
 UE5-ready 3D assets repository for the Kazakh Game project (weapons & characters), built in **Blender 5.2** + **Hunyuan3D-2** sculpted characters.
 
@@ -34,7 +34,12 @@ All `.fbx` files are exported with **UE5 conventions**: `1 Blender meter = 100 U
 | **Steppe Quiver** | `exports/SM_SteppeQuiver.fbx` | `exports/SM_SteppeQuiver.glb` | `weapons/weapons_arsenal.blend` | Fur-trimmed leather quiver |
 | **Runic Cloth Wrap** | `exports/SM_RunicClothWrap.fbx` | `exports/SM_RunicClothWrap.glb` | `weapons/weapons_extras.blend` | Rolled & draped linen wrap with glowing Orkhon Turkic runes |
 | **Main Hero (Sculpted + Rig)** | `exports/SK_SteppeHero.fbx` | `exports/SK_SteppeHero.glb` | `characters/steppe_hero.blend` | 1.82m, ~45k tris game-ready sculpt (Hunyuan3D-2 -> Blender PBR + UE5 humanoid rig) |
-| **Darkkhan Boss (Sculpted + Rig)** | `exports/SK_DarkkhanBoss.fbx` | `exports/SK_DarkkhanBoss.glb` | `characters/darkkhan_boss.blend` | 2.08m, ~50k tris game-ready sculpt (Hunyuan3D-2 -> Blender iron/gold PBR + UE5 rig) |
+| **Darkkhan Boss (Sculpted + Rig)** | `exports/SK_DarkkhanBoss.fbx` | `exports/SK_DarkkhanBoss.glb` | `characters/darkkhan_boss.blend` | Base mesh 2.08m, ~50k tris PBR + UE5 rig (UE5 canonical boss height: **3.0m Phase 1 → 4.0m Phase 2**) |
+
+## UI / Interface & UE5 Agent Sync
+- **Start here (for UE5 / other agents):** [`AGENT_HANDOFF_LOG.md`](AGENT_HANDOFF_LOG.md) — changelog of deleted/active files and UE5 import instructions.
+- **UI Concept Arts & DataTables:** [`interface/`](interface/README.md) (`main_menu/`, `world_map/`, `equipment/`, `hud/`, `pause_and_settings/`).
+- **UI/UX Master Plan & Lore Canon:** [`docs/UE5_UI_UX_MASTER_PLAN.md`](docs/UE5_UI_UX_MASTER_PLAN.md) & [`docs/GDD_KazakhSoulslike.md`](docs/GDD_KazakhSoulslike.md).
 
 ## UE5 Import Tips
 1. Drag any `SM_*.fbx` into UE5 Content Browser -> enable **Combine Meshes** and **Import Materials**.
