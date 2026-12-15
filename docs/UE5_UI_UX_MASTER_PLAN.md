@@ -33,11 +33,10 @@
 ## 2. UI/UX Архитектура (UE5 CommonUI)
 
 - **Палитра:** Көмірдей қара `#0D0F12`, ескі алтын `#C8A45D`, рух көгі `#4EA8DE`, сирек түстер (`Common #9AA0A6`, `Rare #4EA8DE`, `Epic #9B5DE5`, `Legendary #E9B949`).
-- **Ортақ DataTables (`data/` папкасында дайын):**
-  - `data/DT_MainMenuThemes.csv` — аймақтар бойынша басты мәзір атмосферасы.
-  - `data/DT_MapMarkers.csv` — 4 аймақтың Ошақтары, Қыстаулары, Ғибадатханалары, Петроглифтері және Данждары.
-  - `data/DT_ArmorHero.csv` — ГГ сауыттары, бинттері, тұмарлары және статтары.
-  - `data/DT_WolfGear.csv` — Көк бөрі сауыты, тұмары, азу-тырнағы және «Үйір Рухы» рух таңбалары.
+- **Ортақ DataTables және концепт-арттар (`interface/` папкасында дайын):**
+  - `interface/main_menu/DT_MainMenuThemes.csv` + `main_menu_concept.jpg` — аймақтар бойынша басты мәзір атмосферасы.
+  - `interface/world_map/DT_MapMarkers.csv` + `world_map_dala_zhady.jpg` — 4 аймақтың Ошақтары, Қыстаулары, Ғибадатханалары, Петроглифтері және Данждары.
+  - `interface/equipment/DT_ArmorHero.csv` + `DT_WolfGear.csv` + `equipment_menu_concept.jpg` — ГГ сауыттары мен Көк бөрі экипировкасы.
 
 ---
 
