@@ -44,6 +44,15 @@
 - `references/07_locations_dala_zhady_ue5_realistic.jpg` — реалистичные лагерь нөкеров, каньон Таңбалы, советская вышка
 - `references/08_taiga_ruins_ue5_realistic.jpg` — реалистичные руины тайги Жетісу
 
+#### Исторические референсы брони и доспехов (`references/historical_armor/`)
+> **Важно для UE5:** это исторические референсы **форм, силуэтов, ламеллярных пластин, шлемов и масок-личин**. Финальные 3D-ассеты и текстуры в UE5 делать строго в **реалистичном PBR-стиле** (в едином ключе с `references/01_`–`08_`), подробности в [`references/historical_armor/README.md`](references/historical_armor/README.md).
+- `references/historical_armor/01_turkic_khaganate_armor_552_745.jpg` — доспех Тюркского каганата (552–745) и знамя волка
+- `references/historical_armor/02_golden_horde_warrior_armor_1224_1459.jpg` — тяжёлый доспех воина Золотой Орды (1224–1459) для Қара-Батыра / `ARM_Chest_QaraBatyr`
+- `references/historical_armor/03_kazakh_khanate_warrior_armor_1598_1847.jpg` — доспех воина Казахского ханства (1598–1847) с казахским орнаментом
+- `references/historical_armor/04_kipchak_war_mask_helmet_museum.jpg` — музейный фотореференс кыпчакского шлема с маской-личиной (для DARK-KHAN и `ARM_Head_KipchakHelm`)
+- `references/historical_armor/05_golden_horde_warriors_painting.jpg` — строй воинов Золотой Орды, щиты и знамёна для лагерей нөкеров
+- `references/historical_armor/06_kipchak_masked_warrior_spear_saber.jpg` — кыпчакский воин в маске с копьём (`шашақ`) и саблей
+
 ### 3. Документация (`docs/`)
 - `docs/UE5_UI_UX_MASTER_PLAN.md` — главный план интерфейса + решённый лор-канон.
 - `docs/GDD_KazakhSoulslike.md` — общий GDD (синхронизирован с новым каноном).
@@ -52,6 +61,14 @@
 ---
 
 ## Журнал изменений (Changelog)
+
+### [2026-12-15] — Добавлены исторические референсы брони (`references/historical_armor/`)
+- **ДОБАВЛЕНО:**
+  - Новая папка `references/historical_armor/` с 6 историческими референсами (`01_turkic_khaganate_armor_552_745.jpg` .. `06_kipchak_masked_warrior_spear_saber.jpg`) и описанием `references/historical_armor/README.md`.
+- **КАК ИСПОЛЬЗОВАТЬ UE5-АГЕНТУ:**
+  - Брать из этих файлов конструкции ламеллярных пластин, шлемов, кыпчакских масок-личин (`04_`, `06_`), поножей, наручей и орнаментов для брони ГГ (`interface/equipment/DT_ArmorHero.csv`), DARK-KHAN и нөкеров — с обязательной реализацией материалов в **реалистичном UE5 PBR**.
+- **СОХРАНЕНО:**
+  - Все 7 основных реалистичных UE5-референсов в корне `references/` (`01_`–`08_`) не тронуты.
 
 ### [2026-12-15] — Очистка старых референсов, новая структура `interface/` и финализация канона
 - **УДАЛЕНО:**
