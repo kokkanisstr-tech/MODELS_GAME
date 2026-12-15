@@ -1,0 +1,11 @@
+---,Slot,Rarity,Name_KZ,Name_RU,Name_EN,BondLevelReq,HPBonus,ArmorBonus,AttackBonus,SpeedBonus,SpiritSyncBonus,AggroBonus,Passive_RU
+WLF_Armor_HideWrap,WolfArmor,Common,Қасқыр тері жабуы,Лёгкая кожаная попона,Leather Wolf Wrap,1,80,15,5,5,0,10,Базовая защита Көк бөрі от стрел и клыков
+WLF_Armor_SteppeLamellar,WolfArmor,Rare,Дала пластиналы сауыты,Степная ламеллярная броня бөрі,Steppe Wolf Lamellar,5,160,32,10,0,10,25,Снижает входящий урон по Көк бөрі на 20%
+WLF_Armor_MuzTauFurPlate,WolfArmor,Epic,Мұз-Тау аяз сауыты,Морозная броня Мұз-Тау,Muz-Tau Frost Plate,12,240,48,15,5,20,35,Иммунитет к замедлению холодом; атаки накладывают Аяз
+WLF_Armor_KokBoriRunic,WolfArmor,Legendary,Көк Бөрі руна сауыты,Рунический доспех Көк Бөрі,Kok Bori Runic Barding,20,350,65,25,10,40,45,При получении удара выпускает синюю рунную волну
+WLF_Collar_BoneTumar,WolfCollar,Common,Сүйек тұмар,Костяной ошейник-тұмар,Bone Tumar Collar,1,30,5,5,5,15,15,-10% кулдаун команды Q (Фланг)
+WLF_Collar_SilverTamga,WolfCollar,Epic,Күміс Тамға қарғыбауы,Серебряный ошейник Тамги,Silver Tamga Collar,10,70,15,15,10,35,30,Увеличивает длительность «Үйір Рухы» на +4 секунды
+WLF_Fangs_SteelClaws,WolfFangs,Rare,Болат тырнақ,Стальные накладки на клыки и когти,Steel Wolf Claws,4,0,0,22,5,0,10,Атаки Көк бөрі накладывают глубокое кровотечение (Bleed)
+WLF_Fangs_SpiritFangs,WolfFangs,Legendary,Рух азуы,Призрачные клыки Руха,Spirit Infused Fangs,18,40,0,42,15,30,20,Удары Көк бөрі восстанавливают ГГ +4 Руха за укус
+WLF_Rune_SpiritPack,WolfSpiritRune,Epic,Үйір Рухы (Шақыру),Дух Стаи (Призыв стаи),Spirit Pack Summon,6,50,10,15,10,40,35,АКТИВНЫЙ НАВЫК: призывает 2–4 духовных волков на 14с (скейл от Spirit Sync)
+WLF_Rune_QarBarysyLeap,WolfSpiritRune,Legendary,Қар барысы секірісі,Прыжок Снежного Барса,Qar Barysy Spirit Leap,15,60,15,30,25,30,20,АКТИВНЫЙ НАВЫК: Көк бөрі совершает ледяной рывок, сбивая Poise босса

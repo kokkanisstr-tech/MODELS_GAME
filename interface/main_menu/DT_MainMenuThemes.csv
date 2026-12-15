@@ -1,0 +1,5 @@
+---,RegionID,Name_KZ,Name_RU,Name_EN,LightingPreset,WeatherVFX,HeroPose,WolfPose,MusicCue,AccentHex
+Theme_Zhetysu,Zhetysu,Жетісу орманы,Хвойный лес Жетісу,Zhetysu Pine Forest,DuskMountainForest,NS_CampfireEmbers_Mist,Anim_Hero_RestTree,Anim_Wolf_SleepCurled,SC_Menu_DombraWind,#4EA8DE
+Theme_AkDala,AkDala,Ақ-Дала ымырты,Сумерки Ақ-Далы,Ak-Dala Twilight,GoldenSteppeSunset,NS_CampfireEmbers_Dust,Anim_Hero_RestRock,Anim_Wolf_SleepCurled,SC_Menu_SteppeDombra,#C8A45D
+Theme_MuzTau,MuzTau,Мұз-Тау бораны,Метель Мұз-Тау,Muz-Tau Snowstorm,MoonlitGlacierNight,NS_CampfireEmbers_Snow,Anim_Hero_RestCloak,Anim_Wolf_SleepClose,SC_Menu_IceWindQobyz,#7CC6FE
+Theme_KulDala,KulDala,Күл-Дала найзағайы,Гроза Күл-Далы,Kul-Dala Ash Storm,AshenThunderstorm,NS_CampfireEmbers_Ash,Anim_Hero_RestAlert,Anim_Wolf_SleepAlert,SC_Menu_DarkQobyz,#9B5DE5

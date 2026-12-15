@@ -1,0 +1,11 @@
+---,Slot,Rarity,Name_KZ,Name_RU,Name_EN,LevelReq,Armor,HPBonus,StaminaBonus,SpiritBonus,Poise,Weight,RuneSlots,Passive_RU
+ARM_Chest_NomadLeather,Chest,Common,Дала тері шапаны,Степной кожаный чапан,Steppe Leather Chapan,1,18,40,10,0,8,4.5,1,Базовая защита и лёгкий перекат
+ARM_Chest_ZhetysuRanger,Chest,Rare,Жетісу аңшы сауыты,Доспех следопыта Жетісу,Zhetysu Ranger Coat,6,30,85,20,10,14,6.0,2,+10% скорость восстановления стамины в лесу
+ARM_Chest_QaraBatyr,Chest,Epic,Қара-Батыр сауыты,Ламеллярная броня Қара-Батыра,Qara-Batyr Lamellar,14,48,140,10,15,28,9.5,2,+10% окно парирования и +15% урон Guard Counter
+ARM_Chest_TengriGuardian,Chest,Legendary,Тәңір Қорғаушысы сауыты,Доспех Стража Тәңірі,Tengri Guardian Armor,24,68,220,25,35,38,10.0,3,Раз в 60с поглощает смертельный удар синей волной Руха
+ARM_Wraps_Initiate,Wraps,Common,Шәкірт бинттері,Бинты ученика,Initiate Runic Wraps,1,6,0,5,15,2,1.0,1,Позволяют кастовать базовые Знаки Руха
+ARM_Wraps_Tamgaly,Wraps,Epic,Таңбалы бинттері,Рунические бинты Таңбалы,Tamgaly Runic Wraps,12,14,20,10,40,6,1.2,2,+18% скорость накопления Руха в ближнем бою
+ARM_Wraps_FourSpirits,Wraps,Legendary,Төрт Рух мөрі,Печать Четырёх Рухов,Seal of Four Spirits,26,22,50,15,65,10,1.5,3,Синтез двух рун тратит на 25% меньше Руха
+ARM_Head_WolfTymak,Head,Rare,Бөрі тымақ,Волчий тымақ,Wolf Fur Tymak,5,14,45,10,10,6,2.0,1,+25% сопротивление морозу Мұз-Тау
+ARM_Head_KipchakHelm,Head,Epic,Қыпшақ дулығасы,Кыпчакский шлем-личина,Kipchak War Helm,16,28,90,0,15,18,4.5,2,+15% урон по стойкости врагов (Poise)
+ARM_Amulet_QydyrBata,Amulet,Legendary,Қыдыр Ата тұмары,Амулет благословения Қыдыр Ата,Qydyr Ata Talisman,10,8,100,15,25,5,0.5,1,+20% к росту Бедел и усиление связи с Көк бөрі
