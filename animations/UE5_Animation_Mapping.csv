@@ -35,3 +35,7 @@ Stealth Takedown (Behind Check + Motion Warping),Gorka Games (UE5 Tutorial),read
 Smart Stealth AI (Bodies + Search Recovery Loop),Outlaw's Vengeance (UE5 Devlog),ready_to_use,Noker Camps / Munara / Keruen-Sarai,N/A,No instant fail-state; break line-of-sight in taiga fog to reset AI to search,P1
 Parkour Ledge Climb / Precision Jump / Beams,ThunderWolf Parkour v2.2.0 (GASP),needs_improvement,Wolf (Towers / Bayterek Treehouse / Ruins),Yes,Slow PlayRate 0.80-0.85x + add stamina cost for grounded warrior weight,P2
 Tic-Tac Climb & Tic-Tac Vault,ThunderWolf Parkour v2.2.0,removed,N/A,N/A,Removed: flashy wall-kick acrobatics clash with gritty dark-fantasy tone,NONE
+BackStab / Riposte Interface (bp_backstab),Unreal University (UE5 Tutorial),ready_to_use,Wolf (Daggers/Saber) vs Nokers,Yes,Clean CanBackstab/PerformBackstab Blueprint Interface + Enhanced Input,P0
+Parkour Zero-Stutter Flow & Dynamic Camera,Outlaw's Vengeance Parkour Devlog,needs_improvement,Wolf (GASP Vault Transitions),Yes,Apply smooth momentum blends + SpringArm pull-back to GASP vaults only,P2
+Wall-Runs & Fast Rooftop Beam Sprints,Outlaw's Vengeance Parkour Devlog,removed,N/A,N/A,Removed: Assassin's Creed / Titanfall wall-runs break grounded steppe feel,NONE
+Legacy UE4 ALS v4 Stealth Kill,AtomicShow (UE4 Prototype),removed,N/A,N/A,Removed: obsolete UE4 ALS v4; replaced by UE5 GASP + Gorka + Unreal University,NONE

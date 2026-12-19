@@ -23,6 +23,9 @@
 | 9 | [Stealth Takedown UE5](https://youtu.be/enpVbbRRow4) | **Gorka Games** | Пошаговый Blueprint-гайд (Motion Warping + парные монтажи) | Бесплатно (туториал) | **`ready_to_use`** — основа скрытных убийств **Қанжарлар** в лагерях нөкеров |
 | 10 | [Parkour System v2.2.0](https://youtu.be/XceElLFdKiw) | **ThunderWolf** | GASP-интеграция, Precision Jump, Beams, Warp Rotation | Платный (Patreon) | **`needs_improvement`** — оставить балки/уступы под руины, убрать *Tic-Tac* |
 | 11 | [Smart Stealth System](https://youtu.be/s_qX-nedA3E) | **Outlaw's Vengeance** | Девлог / архитектура стелс-AI в UE5 | Бесплатно (видео-референс) | **`ready_to_use`** — умные часовые, реакция на тела, уход от погони |
+| 12 | [Assassin/BackStab System UE5](https://youtu.be/syd8_y7n-C0) | **Unreal University** | UE5 Blueprint Interface (`bp_backstab`) + Enhanced Input | Бесплатно (туториал) | **`ready_to_use`** — чистая архитектура `CanBackstab` / `PerformBackstab` |
+| 13 | [ALS v4 Stealth Kill (UE4)](https://youtu.be/lkZN-CKBuNE) | **AtomicShow** | Устаревший прототип UE4 под **ALS v4** | Видео-превью | **`removed`** — устаревший ALS v4; полностью заменён связкой **GASP + Gorka + Unreal Univ.** |
+| 14 | [Parkour System That Doesn't Suck](https://youtu.be/E9Znu_P7vJQ) | **Outlaw's Vengeance** | Девлог / плавность переходов и динамическая камера | Бесплатно (видео-референс) | **`needs_improvement`** — забираем плавные *vault*-переходы и камеру, убираем *wall-runs* |
 
 ---
 
@@ -37,6 +40,8 @@
 - ❌ **Дублирующиеся In-Place циклы обычной ходьбы/бега** (*9CG Great Sword* / *9CG Fighter*) — полностью заменяются более живым **GASP Motion Matching**.
 - ❌ **5 Throw Finishers + 5 Reactions** (*QwertNikol Counter & Finisher*) — уличные/рестлинг-броски выбиваются из тёмного степного фэнтези и не работают против бронированных **Қара-Батыров**, големов и **DARK-KHAN**.
 - ❌ **Tic-Tac Climb & Tic-Tac Vault** (*ThunderWolf Parkour v2.2.0*) — акробатические отскоки от стен в духе *Mirror's Edge / Assassin's Creed* не подходят приземлённому степному воину.
+- ❌ **UE4 ALS v4 Stealth Kill** (*AtomicShow*) — устаревшая база **UE4 ALS v4**; мы используем современный **UE5 GASP Motion Matching** + **`bp_backstab`** + **Motion Warping**, тянуть старую архитектуру оверлеев ALS смысла нет.
+- ❌ **Wall-Runs** (*Outlaw's Vengeance Parkour*) — бег по стенам не вписывается в тяжёлую физику QAZAQGAME.
 
 > **Важно про GitHub:** мы не можем и не имеем права выкладывать на GitHub пиратские `.fbx`/`.uasset` платных паков с Fab — в этих папках лежат готовые **технические спеки, отфильтрованные списки клипов, настройки улучшения (`Play Rate`, `Hitstop`, `AnimNotify`, `IK Retarget`) и ссылки на официальные источники**. После покупки/скачивания паков с Fab (GASP бесплатный!) просто мигрируй нужные папки в UE5 и отметь галочки в [`UE5_Animation_Mapping.csv`](./UE5_Animation_Mapping.csv).
 
