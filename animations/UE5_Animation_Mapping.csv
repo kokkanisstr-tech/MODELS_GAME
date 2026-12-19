@@ -26,3 +26,8 @@ Double Jump,9CG Fighter,removed,N/A,N/A,Removed: breaks grounded dark-fantasy so
 Air Dodge 4-Ways,9CG Fighter,removed,N/A,N/A,Removed: too arcadey for Elden Ring / Sekiro combat,NONE
 Aerial / Air-to-Floor / Upward Launch,9CG Great Sword & 9CG Fighter,removed,N/A,N/A,Removed: anime/DMC juggling clashes with realistic steppe tone,NONE
 Redundant In-Place Walk/Run Loops,9CG Great Sword & 9CG Fighter,removed,N/A,N/A,Removed: replaced by Epic GASP Motion Matching,NONE
+Parry Timing & Counter-Attack System (Ref),BaconGameDev (UE5 Devlog),ready_to_use,All Parryable Weapons / Shields,Yes,Reference for 0.18-0.24s parry window -> instant stagger -> riposte + Hitstop 0.08s,P0
+Motion Warping + Sphere Trace Combo System,LocoDev (UE5 Tutorial),ready_to_use,Runic Wraps & All Melee Weapons,Yes,Blueprint pattern for target snapping (Motion Warping) + bone-based hit reacts,P0
+15 Paired Counter-Attacks + 15 Reactions,QwertNikol Counter & Finisher,needs_improvement,Wolf (Runic Wraps) vs Human Nokers,Yes,IK Retarget UE4->UE5 + Motion Warping to 156u + cyan rune VFX + Hitstop 0.06-0.08s,P1
+10 Paired Finishers + 10 Reactions,QwertNikol Counter & Finisher,needs_improvement,Wolf (Runic Wraps) vs Human Nokers,Yes,Humans only (not Golems/Dau/Beasts); PlayRate 0.90-0.95x + dark MetaSounds bass,P2
+5 Throw Finishers + 5 Reactions,QwertNikol Counter & Finisher,removed,N/A,N/A,Removed: modern wrestling/street throws clash with armored dark-fantasy tone,NONE

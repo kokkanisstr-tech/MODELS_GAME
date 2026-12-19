@@ -17,6 +17,9 @@
 | 3 | [Longsword Vol.2 (Knight Sword Combat)](https://youtu.be/XIXIkKAxm-A) | **MoCap Central** | **423** mocap, 30 FPS, HEMA Ox/Side Guard, `weapon_r` | Платный (Fab) | **`ready_to_use`** (база) + **`needs_improvement`** (мелкие адаптации) |
 | 4 | [Great Sword Animation Pack](https://youtu.be/p2goT6jGm4M) | **9CG** | 60 FPS, RM + IP, тяжёлый двуручник, IK bones | Платный (Fab) | **`needs_improvement`** — переработать под **Алдаспан** и **DARK-KHAN** |
 | 5 | [Fighter Animation Pack](https://youtu.be/ncrV-_MIkpU) | **9CG** | 60 FPS, RM + IP, рукопашка + 8-way движение | Платный (Fab) | **`needs_improvement`** — крутая база под **Рунические бинты** Волка |
+| 6 | [Parry attacks showcase](https://youtube.com/shorts/VfYw1BFONx0) | **BaconGameDev** | Девлог / референс системы парирования | Бесплатно (видео-референс) | **`ready_to_use`** — эталон тайминга **Parry → Stagger → Counter** |
+| 7 | [Advanced Punch Combat System](https://youtu.be/vbvD0kuSCDs) | **LocoDev** | Пошаговый UE5 Blueprint туториал + Motion Warping | Бесплатно (туториал) | **`ready_to_use`** — основа **Motion Warping**, `SphereTrace` и комбо бинтов |
+| 8 | [Counter & Finisher Animations](https://youtu.be/WlhW3OSu810) | **QwertNikol** | **60** (15 Counter + 10 Finisher + 5 Throw + реакции), UE4, 60 FPS | Платный (Fab) | **`needs_improvement`** — ретаргет UE4→UE5, оставить Counter/Finisher, убрать Throw |
 
 ---
 
@@ -29,6 +32,7 @@
 - ❌ **Aerial / Air-to-Floor / Upward Launch Juggling** (*9CG Great Sword* и *9CG Fighter*) — стиль аниме/DMC, конфликтует с тяжёлым степным оружием.
 - ❌ **Чрезмерные Tornado-крутилки** (*9CG Great Sword*) — нереалистичны для обычного боя (оставляем только как переработанную редкую спец-атаку `Weapon Art` / фазу босса).
 - ❌ **Дублирующиеся In-Place циклы обычной ходьбы/бега** (*9CG Great Sword* / *9CG Fighter*) — полностью заменяются более живым **GASP Motion Matching**.
+- ❌ **5 Throw Finishers + 5 Reactions** (*QwertNikol Counter & Finisher*) — уличные/рестлинг-броски выбиваются из тёмного степного фэнтези и не работают против бронированных **Қара-Батыров**, големов и **DARK-KHAN**.
 
 > **Важно про GitHub:** мы не можем и не имеем права выкладывать на GitHub пиратские `.fbx`/`.uasset` платных паков с Fab — в этих папках лежат готовые **технические спеки, отфильтрованные списки клипов, настройки улучшения (`Play Rate`, `Hitstop`, `AnimNotify`, `IK Retarget`) и ссылки на официальные источники**. После покупки/скачивания паков с Fab (GASP бесплатный!) просто мигрируй нужные папки в UE5 и отметь галочки в [`UE5_Animation_Mapping.csv`](./UE5_Animation_Mapping.csv).
 
