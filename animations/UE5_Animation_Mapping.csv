@@ -31,3 +31,7 @@ Motion Warping + Sphere Trace Combo System,LocoDev (UE5 Tutorial),ready_to_use,R
 15 Paired Counter-Attacks + 15 Reactions,QwertNikol Counter & Finisher,needs_improvement,Wolf (Runic Wraps) vs Human Nokers,Yes,IK Retarget UE4->UE5 + Motion Warping to 156u + cyan rune VFX + Hitstop 0.06-0.08s,P1
 10 Paired Finishers + 10 Reactions,QwertNikol Counter & Finisher,needs_improvement,Wolf (Runic Wraps) vs Human Nokers,Yes,Humans only (not Golems/Dau/Beasts); PlayRate 0.90-0.95x + dark MetaSounds bass,P2
 5 Throw Finishers + 5 Reactions,QwertNikol Counter & Finisher,removed,N/A,N/A,Removed: modern wrestling/street throws clash with armored dark-fantasy tone,NONE
+Stealth Takedown (Behind Check + Motion Warping),Gorka Games (UE5 Tutorial),ready_to_use,Wolf (Daggers / Wraps) vs Human Nokers,Yes,One-shot on scouts/archers; x2.5 backstab + Poise break on heavy guards,P1
+Smart Stealth AI (Bodies + Search Recovery Loop),Outlaw's Vengeance (UE5 Devlog),ready_to_use,Noker Camps / Munara / Keruen-Sarai,N/A,No instant fail-state; break line-of-sight in taiga fog to reset AI to search,P1
+Parkour Ledge Climb / Precision Jump / Beams,ThunderWolf Parkour v2.2.0 (GASP),needs_improvement,Wolf (Towers / Bayterek Treehouse / Ruins),Yes,Slow PlayRate 0.80-0.85x + add stamina cost for grounded warrior weight,P2
+Tic-Tac Climb & Tic-Tac Vault,ThunderWolf Parkour v2.2.0,removed,N/A,N/A,Removed: flashy wall-kick acrobatics clash with gritty dark-fantasy tone,NONE

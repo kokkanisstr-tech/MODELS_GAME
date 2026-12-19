@@ -20,6 +20,9 @@
 | 6 | [Parry attacks showcase](https://youtube.com/shorts/VfYw1BFONx0) | **BaconGameDev** | Девлог / референс системы парирования | Бесплатно (видео-референс) | **`ready_to_use`** — эталон тайминга **Parry → Stagger → Counter** |
 | 7 | [Advanced Punch Combat System](https://youtu.be/vbvD0kuSCDs) | **LocoDev** | Пошаговый UE5 Blueprint туториал + Motion Warping | Бесплатно (туториал) | **`ready_to_use`** — основа **Motion Warping**, `SphereTrace` и комбо бинтов |
 | 8 | [Counter & Finisher Animations](https://youtu.be/WlhW3OSu810) | **QwertNikol** | **60** (15 Counter + 10 Finisher + 5 Throw + реакции), UE4, 60 FPS | Платный (Fab) | **`needs_improvement`** — ретаргет UE4→UE5, оставить Counter/Finisher, убрать Throw |
+| 9 | [Stealth Takedown UE5](https://youtu.be/enpVbbRRow4) | **Gorka Games** | Пошаговый Blueprint-гайд (Motion Warping + парные монтажи) | Бесплатно (туториал) | **`ready_to_use`** — основа скрытных убийств **Қанжарлар** в лагерях нөкеров |
+| 10 | [Parkour System v2.2.0](https://youtu.be/XceElLFdKiw) | **ThunderWolf** | GASP-интеграция, Precision Jump, Beams, Warp Rotation | Платный (Patreon) | **`needs_improvement`** — оставить балки/уступы под руины, убрать *Tic-Tac* |
+| 11 | [Smart Stealth System](https://youtu.be/s_qX-nedA3E) | **Outlaw's Vengeance** | Девлог / архитектура стелс-AI в UE5 | Бесплатно (видео-референс) | **`ready_to_use`** — умные часовые, реакция на тела, уход от погони |
 
 ---
 
@@ -33,6 +36,7 @@
 - ❌ **Чрезмерные Tornado-крутилки** (*9CG Great Sword*) — нереалистичны для обычного боя (оставляем только как переработанную редкую спец-атаку `Weapon Art` / фазу босса).
 - ❌ **Дублирующиеся In-Place циклы обычной ходьбы/бега** (*9CG Great Sword* / *9CG Fighter*) — полностью заменяются более живым **GASP Motion Matching**.
 - ❌ **5 Throw Finishers + 5 Reactions** (*QwertNikol Counter & Finisher*) — уличные/рестлинг-броски выбиваются из тёмного степного фэнтези и не работают против бронированных **Қара-Батыров**, големов и **DARK-KHAN**.
+- ❌ **Tic-Tac Climb & Tic-Tac Vault** (*ThunderWolf Parkour v2.2.0*) — акробатические отскоки от стен в духе *Mirror's Edge / Assassin's Creed* не подходят приземлённому степному воину.
 
 > **Важно про GitHub:** мы не можем и не имеем права выкладывать на GitHub пиратские `.fbx`/`.uasset` платных паков с Fab — в этих папках лежат готовые **технические спеки, отфильтрованные списки клипов, настройки улучшения (`Play Rate`, `Hitstop`, `AnimNotify`, `IK Retarget`) и ссылки на официальные источники**. После покупки/скачивания паков с Fab (GASP бесплатный!) просто мигрируй нужные папки в UE5 и отметь галочки в [`UE5_Animation_Mapping.csv`](./UE5_Animation_Mapping.csv).
 
