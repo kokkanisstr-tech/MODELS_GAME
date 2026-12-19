@@ -1,0 +1,28 @@
+Category,SourcePack,Status,WeaponOrTarget,RootMotion,TuningNotes,Priority
+Motion Matching Locomotion (Starts/Stops/Pivots/Turns),GASP (Epic Free),ready_to_use,Wolf / NPCs / Nokers,Yes,Base locomotion + add MetaSounds footsteps (snow/stone/pine),P0
+Traversal (Vault/Climb/Slide),GASP (Epic Free),ready_to_use,Wolf (Zhetysu & Muz-Tau),Yes,Direct import; fits rocky ruins and mountain slopes,P0
+8-Way Combat & Guard Strafe (v1.1),DOGUN Sword & Shield v1.1,ready_to_use,Wolf (Saber+Shield) / Noker-Sarbaz,Yes+IP,Includes AnimNotifies and Blend Spaces out of the box,P0
+5-Hit Combos & Heavy Charge Attacks,DOGUN Sword & Shield v1.1,ready_to_use,SM_SteppeSaber + SM_SteppeShield,Yes,Add Hitstop 0.045s + Niagara blade ribbon trail,P0
+Parry / Evade / Roll / Knockdown,DOGUN Sword & Shield v1.1,ready_to_use,Wolf / Noker-Sarbaz,Yes,Add Hitstop 0.08s + gold spark VFX on Parry,P0
+HEMA Ox & Side Guard + Transitions,MoCap Central Longsword Vol.2,ready_to_use,Aldaspan / Kara-Batyr,Yes,Blends cleanly with GASP idles,P1
+8-Way Combat Walks & Turns-in-Place,MoCap Central Longsword Vol.2,ready_to_use,Aldaspan / Kara-Batyr,Yes,Motion Matching ready,P1
+Standard/Strong Chains & Charge Thrust,MoCap Central Longsword Vol.2,ready_to_use,Aldaspan / Kara-Batyr,Yes,Ground realistic weight; weapon_r active,P1
+L/R Parries & Directional Hit Reacts,MoCap Central Longsword Vol.2,ready_to_use,All Humanoid Combatants,Yes,Use for crisp directional feedback,P0
+44 Death Variations (Front/Back),MoCap Central Longsword Vol.2,ready_to_use,All Humanoids / Nokers,Yes,Prevents repetitive enemy deaths,P1
+Paired Finishing Moves (Riposte),MoCap Central Longsword Vol.2,ready_to_use,Wolf vs Nokers / Knights,Yes,Link to Poise break x2.5 critical strike,P1
+4-Way Dodge & Perfect Dodge,MoCap Central Longsword Vol.2,ready_to_use,Wolf,Yes,Core soulslike i-frames evasion,P0
+Potion Drinking,MoCap Central Longsword Vol.2,ready_to_use,Wolf (Flask of Qymyz),In-Place,Re-target to sacred Qymyz flask socket,P1
+Heavy Attack Combos & Parry Counters,9CG Great Sword,needs_improvement,Aldaspan / Shoqpar / DARK-KHAN,Yes,Retune PlayRate: 0.65x windup -> 1.35x strike -> 0.8x recovery; add Hitstop 0.09-0.11s,P1
+Running & Dash Attacks,9CG Great Sword,needs_improvement,Aldaspan / DARK-KHAN,Yes,Reduce root motion dash distance by 25-30% to avoid ice-skating,P2
+Buff / Power-Up Animation,9CG Great Sword,needs_improvement,Wolf (Ruhani Tamga Blade Infuse),In-Place,Attach cyan/gold Niagara rune infusion VFX along blade,P1
+Heavy Tornado Spin,9CG Great Sword,needs_improvement,DARK-KHAN Phase 2 Only,Yes,Remove from regular moveset; repurpose as rare slow boss AoE with lightning,P2
+Unarmed Normal Attacks & Combos (6x),9CG Fighter,needs_improvement,Wolf (Runic Wraps / Brawler),Yes,Speed up finisher 1.15x + add Zhel/Naizagai rune VFX on bandaged fists,P1
+Fighter Run Attack,9CG Fighter,needs_improvement,Storm Dash Combo (Zhel+Naizagai),Yes,Pair with blue lightning burst VFX and Hitstop 0.05s,P2
+Fighter Ground Dodge / Roll / Executions,9CG Fighter,needs_improvement,Wolf (Light Load / Wraps),Yes,Use wild hunched stance + rumbling MetaSounds finisher,P2
+Curved Saber Scabbard Draw/Sheathe,MoCap Central Longsword Vol.2,needs_improvement,SM_SteppeSaber + Scabbard,In-Place,Adjust Control Rig wrist angle for curved steppe saber,P2
+Cinematic Intro & Surrender,MoCap Central Longsword Vol.2,needs_improvement,NPCs / Noker Prisoners / Kara-Batyr,Yes,Adapt gestures for mute Wolf storytelling,P3
+DARK-KHAN Scale 2.0 Combat Retarget,MoCap Central Longsword Vol.2,needs_improvement,SK_DarkkhanBoss (3.6m),Yes,Slow PlayRate to 0.65-0.75 + Chaos Cloth cloak clearance,P1
+Double Jump,9CG Fighter,removed,N/A,N/A,Removed: breaks grounded dark-fantasy soulslike physics,NONE
+Air Dodge 4-Ways,9CG Fighter,removed,N/A,N/A,Removed: too arcadey for Elden Ring / Sekiro combat,NONE
+Aerial / Air-to-Floor / Upward Launch,9CG Great Sword & 9CG Fighter,removed,N/A,N/A,Removed: anime/DMC juggling clashes with realistic steppe tone,NONE
+Redundant In-Place Walk/Run Loops,9CG Great Sword & 9CG Fighter,removed,N/A,N/A,Removed: replaced by Epic GASP Motion Matching,NONE
