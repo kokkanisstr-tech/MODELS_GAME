@@ -1,0 +1,24 @@
+Источник: C:\Program Files (x86)\Ghost of Tsushima DIRECTORS CUT\cache_pc\psarc\
+
+gapack_bitmaps_a.psarc	files=11	bytes=5768970	models=0
+gapack_bitmaps_b.psarc	files=2	bytes=699367	models=0
+gapack_bitmaps_c.psarc	files=419	bytes=735027501	models=0
+gapack_bitmaps_d.psarc	files=11	bytes=16953535	models=0
+gapack_bitmaps_e.psarc	files=82	bytes=250970564	models=0
+gapack_bitmaps_f.psarc	files=13	bytes=14332545	models=0
+gapack_bitmaps_g.psarc	files=1	bytes=1398310	models=0
+gapack_bitmaps_h.psarc	files=9	bytes=9787951	models=0
+gapack_bitmaps_h_armor_1.psarc	files=3	bytes=524679	models=0
+gapack_bitmaps_i.psarc	files=27	bytes=5814898	models=0
+gapack_bitmaps_l.psarc	files=5	bytes=2796949	models=0
+gapack_bitmaps_m.psarc	files=1831	bytes=4295968488	models=0
+gapack_bitmaps_p.psarc	files=5	bytes=6292211	models=0
+gapack_bitmaps_t.psarc	files=17	bytes=34430525	models=0
+gapack_bitmaps_u.psarc	files=6	bytes=132042	models=0
+gapack_bitmaps_w.psarc	files=1	bytes=1398300	models=0
+gapack_meshes.psarc	files=336	bytes=213358684	models=336
+gapack_misc_e.psarc	files=1	bytes=4540988	models=0
+gapack_misc_g.psarc	files=79	bytes=60836036	models=0
+gapack_misc_l.psarc	files=11	bytes=21540488	models=0
+gapack_misc_m.psarc	files=19	bytes=17543692	models=0
+gapack_misc_s.psarc	files=6	bytes=1040320	models=0

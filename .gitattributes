@@ -1,0 +1,4 @@
+MODELS.OTHER/**/*.sps filter=lfs diff=lfs merge=lfs -text
+MODELS.OTHER/**/*.xpps filter=lfs diff=lfs merge=lfs -text
+MODELS.OTHER/**/*.texmeshman filter=lfs diff=lfs merge=lfs -text
+MODELS.OTHER/**/*.xmesh filter=lfs diff=lfs merge=lfs -text
