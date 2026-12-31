@@ -1,0 +1,9 @@
+Name,DisplayName_EN,DisplayName_KZ,WeaponClass,Tier,LightDamage,HeavyDamage,StaminaLight,StaminaHeavy,PoiseLight,PoiseHeavy,HitstopSec,RuhGainPerHit,ScaleSTR,ScaleDEX,ScaleRUH,SpecialBonus
+WPN_Kylysh_Base,Steppe Saber & Shield,Дала қылышы мен қалқан,SaberShield,Common,55,105,15,28,18,42,0.045,10,C,B,E,Balanced parry & guard counter
+WPN_Kylysh_Bulat,Bulat Steppe Saber,Болат қылыш (+2),SaberShield,Rare,68,128,15,28,22,50,0.050,12,C,A,D,+22% DMG & +15% bleed buildup
+WPN_Aldaspan_Base,Iron Aldaspan,Темір алдаспан,Greatsword,Common,95,175,24,42,38,85,0.095,14,A,D,E,Breaks shields & Balbal armor (+35% vs Stone)
+WPN_Aldaspan_Bulat,Batyr Bulat Aldaspan,Батыр алдаспаны (+2),Greatsword,Rare,116,214,24,42,46,102,0.105,16,S,D,D,Heavy shockwave on charged R2
+WPN_Naiza_Base,Steppe Spear,Дала найзасы,Spear,Common,62,118,17,30,22,48,0.055,11,C,B,E,Long reach thrust & anti-charge vs Beasts
+WPN_Daggers_Base,Twin Khanjars,Қос қанжар,DualDaggers,Common,36,78,10,20,10,24,0.035,12,E,A,C,2x rapid hits; +40% Backstab & Stealth crit
+WPN_Sadaq_Base,Nomad Recurve Bow,Көшпенді садағы,Bow,Common,58,125,14,26,15,45,0.040,9,D,A,E,Headshot x2.0; staggers charging enemies
+WPN_Wraps_Base,Orkhon Runic Wraps,Орхон руна бинттері,RunicWraps,Common,42,88,11,22,15,35,0.040,16,D,B,A,+40% Ruh gain; scales +18% under Qargys Whisper

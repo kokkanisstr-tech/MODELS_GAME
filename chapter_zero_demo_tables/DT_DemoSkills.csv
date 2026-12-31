@@ -1,0 +1,17 @@
+Name,DisplayName_EN,DisplayName_KZ,Branch,Tier,CostPoints,RuhCost,CooldownSec,GameplayTag,EffectSummary
+SKL_W1_SteadyHand,Steady Hand,Берік қол,Warrior,1,1,0,0,Passive.Warrior.SteadyHand,-15% stamina cost on light/heavy attacks and blocking
+SKL_W2_IronParry,Iron Deflection,Темір тойтарыс,Warrior,2,1,0,0,Passive.Warrior.IronParry,+25% Parry timing window (0.22s -> 0.28s)
+SKL_W3_GuardCounter,Batyr Guard Counter,Батыр қарымтасы,Warrior,3,2,0,0,Ability.Warrior.GuardCounter,Heavy attack right after block deals +45% Poise damage
+SKL_W4_Breaker,Armor Breaker,Сауыт бұзар,Warrior,4,2,0,0,Passive.Warrior.Breaker,Riposte critical multiplier x3.0 and heals 15% Max HP
+SKL_R1_Zhel,Rune: Zhel (Wind),Жел рунасы,Spirit,1,1,20,4,Ability.Rune.Zhel,Quick wind blast breaks enemy guard and deflects arrows
+SKL_R2_Naizagai,Rune: Naizagai (Lightning),Найзағай рунасы,Spirit,2,1,28,6,Ability.Rune.Naizagai,90 lightning DMG (x1.5 vs metal/Zheztyrnak) or 20s weapon infuse
+SKL_R3_KalkanRuh,Rune: Kalkan-Ruh (Shield),Қалқан-Рух,Spirit,3,2,30,10,Ability.Rune.KalkanRuh,Absorbs 1 hit and converts impact into +25 Ruh
+SKL_R4_QargysMaster,Master of Qargys (Kun),Қарғыс билеушісі (Күн),Spirit,4,2,35,14,Ability.Rune.KunCleanse,Burns all accumulated Qargys into 2.0x AoE golden solar blast
+SKL_N1_KokBoriFlank,Kok Bori: Flank (Q),Көк бөрі: Шабуыл,Nature,1,1,0,9,Ability.Companion.Flank,Kok Bori lunges for 70 DMG + 40 Poise and draws aggro for 3s
+SKL_N2_WindStep,Steppe Wind-Step,Дала желі,Nature,2,1,0,0,Passive.Nature.WindStep,+20% dodge distance and +2 frames of i-frames
+SKL_N3_TaigaShadow,Shadow of the Taiga,Тайга көлеңкесі,Nature,3,2,0,0,Passive.Nature.TaigaShadow,-40% footstep noise; +30% Stealth Backstab and Bow headshot DMG
+SKL_N4_SpiritMerge,Spectral Kok Bori,Рухани бірігу,Nature,4,2,45,25,Ability.Companion.SpiritMerge,Kok Bori ignites with blue Ruh for 12s (2x damage + frost aura)
+SKL_C1_StormDash,Combo: Storm Dash,Дауыл серпіні,Synthesis,3,0,45,12,Ability.Combo.StormDash,Unlocked by Zhel+Naizagai: lightning dash through enemies (145 DMG + stun)
+SKL_C2_SolarBlade,Combo: Solar Blade,Күн жүзі,Synthesis,3,0,35,20,Ability.Combo.SolarBlade,Unlocked by Kun+Weapon: +25% radiant DMG vs witches/Zheztyrnak/Balbals
+SKL_C3_FrostTrap,Combo: Frost Trap,Мұз тұзақ,Synthesis,4,0,40,16,Ability.Combo.FrostTrap,Unlocked by Tuzak+Qar Barysy sign: freezes enemies for shatter crit
+SKL_LEG_Ayaz,Legendary: Ayaz (Qar Barysy),Аяз таңбасы,Legendary,5,0,50,18,Ability.Legendary.Ayaz,Demo Finale reward: snow-leopard spirit dash + frost wave

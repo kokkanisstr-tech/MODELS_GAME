@@ -1,0 +1,11 @@
+Name,DisplayName_EN,DisplayName_KZ,Rank,MaxHP,MaxPoise,LightDMG,HeavyDMG,QargysInflict,Armor,WeaknessTag,ZhanReward,Notes
+ENM_Bandit_Cutthroat,Ragged Cutthroat,Қанжар-қарақшы,Fodder,140,35,35,60,0,5,Any,65,Early tutorial bandit in rags
+ENM_Bandit_Spear,Bandit Spearman,Найза-қарақшы,Fodder,175,45,42,72,0,10,Any,80,Keeps mid-range poke distance
+ENM_Noker_Archer,Noker Scout Archer,Барлаушы-мерген,Regular,165,45,45,75,0,12,Stealth.Backstab,95,Alerts camp if not eliminated first
+ENM_Noker_Swordsman,Noker Swordsman,Нөкер-сарбаз,Regular,310,85,65,98,0,25,Ability.Rune.Zhel,155,Holds shield block; open to Parry/Riposte
+ENM_Shadow_Wolf,Shadow Steppe Wolf,Көлеңке қасқыр,Beast,185,50,48,80,10,8,Ability.Rune.Kun,100,Flanks in packs of 2 in Misty Grove
+ENM_Kara_Bakshy,Bone-Mask Bakshy,Қара-бақсы,Elite,230,45,55,90,25,15,Ability.Rune.Kun,210,Casts Qargys bolts & buffs allies; priority target
+ENM_Zheztyrnak,Zheztyrnak (Copper Claws),Жезтырнақ,MiniBoss,640,120,80,130,15,20,Ability.Rune.Naizagai,450,Side Quest 1 ambush; lightning x1.5 on copper claws
+ENM_Noker_Commander,Noker Commander (Zhuzbasy),Жүзбасы,MiniBoss,680,145,85,135,0,35,Parry.Riposte,480,Side Quest 2 Munara Tower boss; drops Sun Rune
+ENM_Balbal_Guardian,Awakened Balbal-tas,Оянған Балбал-тас,MiniBoss,780,170,110,160,15,45,Weapon.BluntOrHeavy,520,Canyon gatekeeper; immune to bleed; weak to Aldaspan
+BOSS_Qar_Barysy,Qar Barysy (Snow Guardian),Қар барысы,DemoBoss,1650,220,90,145,0,22,Coop.KokBori,1200,2-Phase trial (Phase 2 at 55% HP); ends cleanly at 15% HP with spirit recognition
